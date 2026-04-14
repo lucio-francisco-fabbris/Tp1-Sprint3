@@ -1,0 +1,2 @@
+import express from 'express';
+import { obtenerTodosSueperHeroesController, nuevoSuperHeroesController, actualizarSuperHeroesController, eliminarSuperHeroesPorIdController, eliminarSuperHeroesPorNombreController } from '../controllers/superheroesController.mjs';
